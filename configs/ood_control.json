@@ -1,0 +1,27 @@
+{
+  "dataset": "control",
+  "density_level": 2,
+  "pd": 1,
+  "realizations": 5,
+  "roots": [
+    202610251701,
+    202610251702,
+    202610251703,
+    202610251704,
+    202610251705
+  ],
+  "stream": "duration_paired",
+  "checkpoint": "synthetic.pth",
+  "class_filter": null,
+  "evaluation_start": 31,
+  "prediction_horizons": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "bound_m": 5000,
+  "persistent_frames": 3
+}

@@ -1,0 +1,148 @@
+{
+  "class_names": [
+    "large_aircraft",
+    "small_aircraft"
+  ],
+  "mode_names": [
+    "CV",
+    "CA",
+    "CT",
+    "BURST"
+  ],
+  "profile_names": [
+    "transit",
+    "patrol",
+    "maneuver"
+  ],
+  "envelopes": {
+    "large_aircraft": {
+      "v_init": [
+        180.0,
+        250.0
+      ],
+      "v_min": 150.0,
+      "v_max": 260.0,
+      "v_target": [
+        185.0,
+        245.0
+      ],
+      "omega_max_deg": 2.0,
+      "omega_work_frac": 0.7,
+      "omega_noise_deg_s": 0.06,
+      "a_cmd_max": 4.5,
+      "cruise_accel_noise_mps2": 0.8,
+      "speed_tau_s": [
+        90.0,
+        180.0
+      ],
+      "turn_tau_s": [
+        22.0,
+        48.0
+      ],
+      "switch_lead_time_s": 60.0,
+      "max_heading_change_deg": 100.0,
+      "waypoint_count": [
+        4,
+        7
+      ],
+      "profile_probs": [
+        0.4,
+        0.45,
+        0.15
+      ],
+      "burst_prob": 0.0,
+      "burst_count_range": [
+        0,
+        0
+      ],
+      "burst_duration_frames": [
+        0,
+        0
+      ],
+      "burst_omega_frac": 1.0,
+      "burst_a_cmd_max": 4.5
+    },
+    "small_aircraft": {
+      "v_init": [
+        230.0,
+        400.0
+      ],
+      "v_min": 180.0,
+      "v_max": 450.0,
+      "v_target": [
+        260.0,
+        360.0
+      ],
+      "omega_max_deg": 18.0,
+      "omega_work_frac": 0.42,
+      "omega_noise_deg_s": 0.18,
+      "a_cmd_max": 16.0,
+      "cruise_accel_noise_mps2": 2.0,
+      "speed_tau_s": [
+        30.0,
+        80.0
+      ],
+      "turn_tau_s": [
+        10.0,
+        26.0
+      ],
+      "switch_lead_time_s": 22.0,
+      "max_heading_change_deg": 150.0,
+      "waypoint_count": [
+        5,
+        9
+      ],
+      "profile_probs": [
+        0.2,
+        0.45,
+        0.35
+      ],
+      "burst_prob": 0.55,
+      "burst_count_range": [
+        1,
+        2
+      ],
+      "burst_duration_frames": [
+        1,
+        2
+      ],
+      "burst_omega_frac": 0.95,
+      "burst_a_cmd_max": 22.0
+    }
+  },
+  "generator": "prepare_u400.py",
+  "notes": "Preserved old truth/splits; paired residual rescaling. No clutter or missed detections. TRACON reference retains its original uncertainty.",
+  "preset": "full",
+  "output_root": "outputs/generated",
+  "dataset_id": "RadarTrack-U400-v1",
+  "seed": 0,
+  "train_tracks": 4800,
+  "val_tracks": 600,
+  "test_tracks": 600,
+  "online_tracks": 0,
+  "frame_count": 300,
+  "dt": 6.0,
+  "area_size_m": 400000.0,
+  "route_limit_m": 165000.0,
+  "area_margin_m": 2500.0,
+  "measurement_noise_mode": "global_xy",
+  "sigma_z": 400.0,
+  "large_sigma_z": 400.0,
+  "small_sigma_z": 400.0,
+  "position_scale": 2700.0,
+  "class_balance": 0.5,
+  "strict_class_balance": true,
+  "enable_burst": false,
+  "speed_margin_mps": 8.0,
+  "max_attempts": 2500,
+  "max_near_20km_frac": 0.1,
+  "max_near_10km_frac": 0.02,
+  "max_speed_near_limit_frac": 0.04,
+  "max_turn_near_limit_frac": 0.04,
+  "max_straight_frac_per_track": 0.4,
+  "area_half_m": 200000.0,
+  "max_accel_guard_mps2": [
+    16.0,
+    88.0
+  ]
+}

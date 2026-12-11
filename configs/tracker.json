@@ -1,0 +1,29 @@
+{
+  "dt": 6.0,
+  "seq_len": 30,
+  "pred_len": 5,
+  "position_scale": 2700.0,
+  "area_half_m": 200000.0,
+  "measurement_sigma_m": 400,
+  "imm_pda": {
+    "init_mode": "target_measurement",
+    "association_mode": "standard_pda",
+    "pd": 1.0,
+    "pg": 0.997,
+    "gate_chi2": 11.829,
+    "max_gate_radius_m": 30000.0,
+    "expected_clutter_per_frame": 1600,
+    "transition_self_prob": 0.9,
+    "omega_deg": 2.0,
+    "singer_beta": 0.5,
+    "q_position_std": 60.0,
+    "q_velocity_std": 80.0,
+    "q_acceleration_std": 25.0,
+    "initial_position_std": 1300.0,
+    "initial_velocity_std": 190.0,
+    "initial_acceleration_std": 30.0,
+    "alpha_gate": 0.5,
+    "gate_center_mode": "imm_predict",
+    "gate_mode": "IMM_fused_common_gate"
+  }
+}

@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+outputs*/
+data/raw/
+data/TRACON.npz
+.venv/
+data/synthetic_train.npz
+data/synthetic_validation.npz
+data/TRACON_train.npz
+data/TRACON_validation.npz

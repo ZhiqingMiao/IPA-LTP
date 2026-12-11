@@ -1,0 +1,20 @@
+{
+  "model": "informer",
+  "enc_in": 2,
+  "dec_in": 2,
+  "c_out": 2,
+  "d_model": 512,
+  "n_heads": 8,
+  "e_layers": 2,
+  "d_layers": 1,
+  "d_ff": 2048,
+  "factor": 5,
+  "dropout": 0.05,
+  "attn": "prob",
+  "embed": "timeF",
+  "freq": "h",
+  "activation": "gelu",
+  "distil": true,
+  "mix": true,
+  "use_gpu": true
+}

@@ -1,0 +1,28 @@
+{
+  "synthetic.pth": {
+    "sha256": "5db9e0e3de6d1c24e7659153f188b3cb40d042910a38fdebd72190b1828fdba0",
+    "bytes": 65763235,
+    "position_scale_m": 2700,
+    "input_positions": 31,
+    "input_increments": 30,
+    "future_steps": 5,
+    "training_seed": 0,
+    "best_epoch": 10,
+    "best_validation_mse": 0.004553034248934709,
+    "dataset_id": "RadarTrack-U400-v1",
+    "backend_id": "InforMTP-U400-v1"
+  },
+  "tracon.pth": {
+    "sha256": "193ee7126fe19df4449d84442565ffe61b104ba19de36bf9136a3b5a4089f60e",
+    "bytes": 65764405,
+    "position_scale_m": 2700,
+    "input_positions": 31,
+    "input_increments": 30,
+    "future_steps": 5,
+    "training_seed": 0,
+    "best_epoch": 6,
+    "best_validation_mse": 0.0027725692465901375,
+    "dataset_id": "TRACON-U400-v1",
+    "backend_id": "InforMTP-TRACON-U400-v1"
+  }
+}

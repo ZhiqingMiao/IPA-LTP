@@ -1,0 +1,20 @@
+{
+  "seed": 0,
+  "validation_seed": 4002026,
+  "batch_size": 128,
+  "max_epochs": 10,
+  "patience": 3,
+  "learning_rate": 0.0001,
+  "gradient_clip": null,
+  "frames": 300,
+  "train_tracks": 4800,
+  "validation_tracks": 600,
+  "schedule": {
+    "name": "epoch_decay",
+    "factor": 0.5
+  },
+  "train_sha256": "4ae69ebe4170942632462603cf8791b119eff5fe7f61c987ba60543cf67a4b3a",
+  "train_file": "data/synthetic_train.npz",
+  "validation_sha256": "1614c60c8699216f3c66679c7c1a19f2b60545fab0f8b480055e840f7243e23b",
+  "validation_file": "data/synthetic_validation.npz"
+}

@@ -1,0 +1,86 @@
+{
+  "control.npz": {
+    "sha256": "b6ac2fd96234f01260d6f9b65bd950831a465591085d9d213dfd99f27eba97f6",
+    "arrays": {
+      "truth": [
+        300,
+        300,
+        2
+      ],
+      "target": [
+        300,
+        300,
+        2
+      ],
+      "classes": [
+        300
+      ],
+      "ids": [
+        300
+      ]
+    }
+  },
+  "duration_ood.npz": {
+    "sha256": "d4e0b6a0e7e5c781eb1122c9457bc15ac6c6be1a93ee93382e62f24725044ff7",
+    "arrays": {
+      "truth": [
+        300,
+        300,
+        2
+      ],
+      "target": [
+        300,
+        300,
+        2
+      ],
+      "classes": [
+        300
+      ],
+      "ids": [
+        300
+      ]
+    }
+  },
+  "ID.npz": {
+    "sha256": "566c32ccc3f2b5af55aeef826cd204842bdda47b87e56ff98747e554b1fe42ba",
+    "arrays": {
+      "truth": [
+        600,
+        300,
+        2
+      ],
+      "target": [
+        600,
+        300,
+        2
+      ],
+      "classes": [
+        600
+      ],
+      "ids": [
+        600
+      ]
+    }
+  },
+  "OOD.npz": {
+    "sha256": "fc48f130ec97dad1ad5cbc073198b3cd7826affdc4599b3106a256b0f64b5ee8",
+    "arrays": {
+      "truth": [
+        600,
+        300,
+        2
+      ],
+      "target": [
+        600,
+        300,
+        2
+      ],
+      "classes": [
+        600
+      ],
+      "ids": [
+        600
+      ]
+    }
+  }
+}

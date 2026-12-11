@@ -1,0 +1,22 @@
+{
+  "seed": 0,
+  "validation_seed": 4002026,
+  "batch_size": 128,
+  "max_epochs": 40,
+  "patience": 8,
+  "learning_rate": 0.0001,
+  "gradient_clip": 1.0,
+  "frames": 67,
+  "train_tracks": 4200,
+  "validation_tracks": 1200,
+  "schedule": {
+    "name": "plateau",
+    "factor": 0.5,
+    "patience": 2,
+    "min_lr": 1e-06
+  },
+  "train_sha256": "c6f0bdafc16e9ecdd2a09934ab9dd5351b7f77c3409ca0549f1fd85148a60b42",
+  "train_file": "data/TRACON_train.npz",
+  "validation_sha256": "f69f45e65efcb1a0fe22a75064e59b1edbc0bcb2cd10332bdccdffe39becf06f",
+  "validation_file": "data/TRACON_validation.npz"
+}

@@ -1,0 +1,27 @@
+{
+  "dataset": "OOD",
+  "density_level": 2,
+  "pd": 1,
+  "realizations": 5,
+  "roots": [
+    20261022,
+    20261023,
+    20261024,
+    20261025,
+    20261026
+  ],
+  "stream": "OOD",
+  "checkpoint": "synthetic.pth",
+  "class_filter": 0,
+  "evaluation_start": 31,
+  "prediction_horizons": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "bound_m": 5000,
+  "persistent_frames": 3
+}
